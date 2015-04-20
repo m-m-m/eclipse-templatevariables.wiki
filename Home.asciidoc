@@ -1,0 +1,7 @@
+= eclipse-templatevariables
+
+This is a plugin for http://eclipse.org[Eclipse] that provides additional template variables to JDT code templates.
+
+== Features
+
+== Installation
