@@ -3,5 +3,29 @@
 This is a plugin for http://eclipse.org[Eclipse] that provides additional template variables to JDT code templates.
 
 == Features
+With this plugin you can use additional variables in your JDT code templates (e.g. +Window > Preferences > Java > Code Style > Templates > Code Templates+).
+
+* ${project_version} refers to the current version of your m2e project (from +pom.xml+) but excluding any +-SNAPSHOT+.
+* ${project_artifactId} refers to the current project artifactId of your m2e project (from +pom.xml+).
+* ${project_name} refers to the current project name of your m2e project (from +pom.xml+).
+
 
 == Installation
+Advanced users will only need the https://m-m-m.github.io/eclipse-templatevariables/latest[Update Site].
+
+1. From the Menu select +Help > Install New Software...+
+1. Click on the +Add+ button
+1. Enter +templatevariables+ for +Name+
+1. Enter https://m-m-m.github.io/eclipse-templatevariables/latest for +Location+
+1. Confirm with +OK+ button
+1. Wait a moment (ensure +templatevariables+ is entered for +Work with+)
+1. In the selection area expand +mmm Tools+ and check +mmm-TemplateVariables+
+1. Click on +Next+
+1. Click on +Next+ again
+1. You need to read and confirm the license agreement
+1. Then click on +Finish+
+1. Wait a while
+1. Confirm the security warning about unsigned content with +OK+
+1. Confirm to restart Eclipse with +Yes+
+1. Wait until eclipse is restarted
+1. Enjoy the new plugin
