@@ -7,9 +7,9 @@ With this plugin you can use additional variables in your JDT code templates (e.
 
 For http://maven.apache.org[maven] project using http://eclipse.org/m2e/[m2e] the following variables are resolved from +pom.xml+:
 
-* ${project_version} refers to the current version of your m2e project but excluding any +-SNAPSHOT+.
-* ${project_artifactId} refers to the current project artifactId of your m2e project.
-* ${project_name} refers to the current project name of your m2e project.
+* +${project_version}+ refers to the current version of your m2e project but excluding any +-SNAPSHOT+.
+* +${project_artifactId}+ refers to the current project artifactId of your m2e project.
+* +${project_name}+ refers to the current project name of your m2e project.
 
 The most common use-case is to add the following to the JavaDoc of your type-comment:
 [source]
