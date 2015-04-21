@@ -5,10 +5,28 @@ This is a plugin for http://eclipse.org[Eclipse] that provides additional templa
 == Features
 With this plugin you can use additional variables in your JDT code templates (e.g. +Window > Preferences > Java > Code Style > Templates > Code Templates+).
 
-* ${project_version} refers to the current version of your m2e project (from +pom.xml+) but excluding any +-SNAPSHOT+.
-* ${project_artifactId} refers to the current project artifactId of your m2e project (from +pom.xml+).
-* ${project_name} refers to the current project name of your m2e project (from +pom.xml+).
+For http://maven.apache.org[maven] project using http://eclipse.org/m2e/[m2e] the following variables are resolved from +pom.xml+:
 
+* ${project_version} refers to the current version of your m2e project but excluding any +-SNAPSHOT+.
+* ${project_artifactId} refers to the current project artifactId of your m2e project.
+* ${project_name} refers to the current project name of your m2e project.
+
+The most common use-case is to add the following to the JavaDoc of your type-comment:
+[source]
+____
+@since ${project_version}
+____
+
+So new types created with Eclipse automatically carry the version of your project that introduced the new type.
+
+Further, eclipse already provides the ability to define and manage key/value pairs in +Window > Preferences > Run/Debug > String Substituion+. This plugins makes these key/value pairs available as variables so you can use them in JDT code templates.
+
+So you can e.g. define the variable +author+ with the value you like to have. Then you can use +${author}+ instead of +${user}+. Instead of tweaking the system properties and faking your +user.name+ what is actually a bad hack you can now just change the value of +author+ in the preferences. Simply change your code-templates to use this line:
+
+[source]
+____
+@author ${author}
+____
 
 == Installation
 Advanced users will only need the https://m-m-m.github.io/eclipse-templatevariables/latest[Update Site].
